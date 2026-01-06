@@ -40,7 +40,8 @@ a.active {
   display: flex;
   align-items: center;
   gap: 2.5rem;
-  font-family: "PT Serif", serif;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 18px;
   list-style: none;
   color: white;
 }
@@ -65,22 +66,40 @@ a.active {
   background-size: cover;
   display: flex;
   align-items: center;
+  position: relative;
+  height: 100vh;
+}
+.new::before{
+  content: "";
+  background-color: #000000;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 10%;
 }
 .write {
   display: flex;
   flex-direction: column;
   align-items: start;
   color: white;
+  position: relative;
+  z-index: 3;
   h1 {
     font-family: "Nunito Sans", sans-serif;
     font-size: 54px;
     font-weight: 700;
     width: 70%;
   }
+  p{
+     font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 22px;
+  }
 }
 .Findb {
   margin-top: 30px;
-  border: 1px solid white;
+  border: 1px solid black;
   background-color: #000000;
   border-radius: 50px;
   padding-block: 14px;
@@ -120,6 +139,9 @@ a.active {
 .boxes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+  width: 70%;
+  margin-inline: auto;
+  
 }
 .box {
   padding-inline: 80px;
@@ -129,6 +151,8 @@ a.active {
   align-items: center;
   flex-direction: column;
   color: white;
+  width: 70%;
+  margin-inline: auto;
   h1 {
     margin-top: 42px;
     margin-bottom: 15px;
@@ -153,13 +177,14 @@ a.active {
 }
 .About {
   display: flex;
-  align-items: center;
+  align-items: start;
   justify-content: space-between;
   gap: 3.125rem;
   background-color: #000000;
+  padding-block: 100px;
 }
 .About-text {
-  width: 494px;
+  width: 450px;
   color: white;
   h1 {
     font-family: "Nunito Sans", sans-serif;
@@ -187,20 +212,23 @@ a.active {
   background-color: #000000;
 }
 .About-image {
-  padding-top: 69px;
-  padding-bottom: 138px;
+     height: 540px;
+    width: 540px;
+    border-radius: 20px;
+    overflow: hidden;
 }
 .organization {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 3.125rem;
+  padding-block: 100px;
 }
 .email-img {
   display: flex;
   align-items: center;
-  gap: 0.625rem;
-  justify-content: center;
+  gap: 20px;
+  
 
   padding-top: 20px;
 }
@@ -212,14 +240,24 @@ a.active {
     font-weight: 700;
     font-style: bold;
     font-size: 42px;
+    padding-bottom: 20px;
+  }
+  p{
+    font-family: "PT Serif", serif;
+        font-weight: 200;
+        font-style: regular;
+        font-size: 18px;
   }
 }
 .cap {
-  width: 615px;
-  height: 615px;
+  width: 450px;
+  height: 450px;
+  border-radius: 20px;
+        overflow: hidden;
   flex-shrink: 0;
 }
 .email {
+  border-bottom: 1px solid white;
   h3 {
     font-family: "PT Serif", serif;
     font-weight: 400;
@@ -229,46 +267,46 @@ a.active {
 
 .foot {
   display: flex;
-
+padding-bottom: 110px;
   justify-content: space-between;
   gap: 1.875rem;
   padding-inline: 80px;
 }
 
 .plist {
-  margin-top: 101px;
-  margin-bottom: 46px;
+ 
 
-  line-height: 1cm;
-  font-family: "PT Serif", serif;
+  line-height: 25px;
+  font-family: "Nunito Sans", sans-serif;
   font-weight: 400;
   font-style: regular;
-  font-size: 14px;
+  font-size: 18px;
 
   h3 {
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
     font-style: bold;
     font-size: 20px;
+    padding-bottom: 10px;
   }
 }
 .li {
   list-style: none;
 }
 .logo {
-  margin-top: 40px;
+  
   width: 320px;
   p {
-    font-family: "PT Serif", serif;
+    font-family: "Nunito Sans", sans-serif;
     font-weight: 400;
     font-style: regular;
-    font-size: 18px;
+    font-size: 16px;
 
     text-align: start;
   }
 }
 .headtext {
-  margin-top: 101px;
+  
   h3 {
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
@@ -283,45 +321,103 @@ a.active {
   }
 }
 footer {
-  background-color: #000000;
+  background-color: #20231e;
   color: white;
+  padding-block: 100px;
   p {
     text-align: center;
-    margin-top: 18px;
+    
     padding-bottom: 21px;
   }
 }
+.back-img{
+  background-image: url(/design/unsplash-image-2yN10KHNTzM.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  padding-block: 210px;
+  display: flex;
+  position: relative;
+  h1{
+     font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 45px;
+    padding-bottom: 10px;
+  }
+  p{
+      font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    font-style: bold;
+    font-size: 18px;
+    width: 30%;
+  }
+}
+.neechay{
+  padding-top: 20px;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 16px;
+}
+.back-img::before{
+  content: "";
+    background-color: #000000;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 10%;
+}
+
+.About-back{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+ 
+  text-align: center;
+  position: relative;
+    z-index: 3;
+    color: white;
+}
 .Strategies {
-  background-color: #000000;
+  background-color: #20231e;
 }
 .top2 {
   display: flex;
   align-items: center;
 
-  gap: 3.125rem;
+  gap: 4.125rem;
   padding-block: 105px;
-  background-color: #000000;
+  background-color: #20231e;
   color: white;
   margin-bottom: 49px;
+  
 }
 .Allingham {
-  width: 77ch;
-  text-transform: uppercase;
   h1 {
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
     font-style: bold;
-    font-size: 54px;
+    font-size: 36px;
+    text-transform: uppercase;
+    padding-bottom: 15px;
   }
 }
 .Allingham-text {
-  width: 68ch;
+  
   p {
     font-family: "PT Serif", serif;
     font-weight: 400;
     font-style: regular;
     font-size: 18px;
+    padding-bottom: 20px;
   }
+}
+.mob{
+  width: 434px;
+    border-radius: 15px;
+    overflow: hidden;
+    flex-shrink: 0;
 }
 .Build {
   display: flex;
@@ -334,7 +430,7 @@ footer {
 .build-image {
   width: 502px;
   height: 607px;
-  border-radius: 127px;
+  border-radius: 40px;
   overflow: hidden;
 }
 .build-text {
@@ -351,6 +447,7 @@ footer {
     font-style: regular;
     font-size: 18px;
     width: 73%;
+    padding-bottom: 14px;
   }
 }
 .Together {
@@ -369,47 +466,64 @@ footer {
   font-style: bold;
   font-size: 14px;
 }
+.Color {
+  background-color: #20231e;
+}
 .Singular {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 2.5rem;
-  margin-bottom: 60px;
+  padding-block: 60px;
+    color: white;
+    background-color: #20231e;
 }
 .singular-image {
-  width: 502px;
-  height: 587px;
+width: 354px;
+ 
   border-radius: 127px;
   overflow: hidden;
+  flex-shrink: 0;
 }
 .singular-text {
-  width: 56%;
+  
   h1 {
     padding-bottom: 19px;
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
     font-style: bold;
     font-size: 42px;
-    width: 70%;
+    width: 100%;
   }
   p {
     font-family: "PT Serif", serif;
     font-weight: 400;
     font-style: regular;
     font-size: 18px;
+    padding-bottom: 15px;
   }
 }
 .employee-backgroung-image {
-  background-image: url(/design//qwe.png);
+  background-image: url(/design/hamza.webp);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+  position: relative;
 }
+.employee::before {
+    content: "";
+    background-color: #000000;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 15%;
+  }
 .employee {
   color: white;
   text-align: center;
   padding-top: 180px;
-  padding-bottom: 290px;
+    padding-bottom: 120px;
+    
   h1 {
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
@@ -418,19 +532,20 @@ footer {
     padding-bottom: 16px;
   }
   p {
-    font-family: "PT Serif", serif;
+    font-family: "Nunito Sans", sans-serif;
     font-weight: 400;
     font-style: regular;
     font-size: 18px;
-    width: 44%;
+    width: 23%;
     margin-inline: auto;
   }
+  
 }
 .ul-list {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 286px;
+  justify-content: center;
+  gap: 200px;
 
   margin-bottom: 111px;
   padding-right: 30px;
@@ -444,7 +559,7 @@ footer {
 }
 .Logo-heading {
   text-align: center;
-  padding-top: 88px;
+  padding-top: 40px;
 
   h1 {
     padding-top: 50px;
@@ -452,24 +567,29 @@ footer {
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
     font-style: bold;
-    font-size: 60px;
+    font-size: 45px;
   }
 }
 .index {
   p {
-    font-family: "PT Serif", serif;
+    font-family: "Nunito Sans", sans-serif;
     font-weight: 400;
     font-style: regular;
-    font-size: 30px;
+    font-size: 22px;
     padding-bottom: 73px;
   }
 }
 .contact-image {
-  background-image: url(/design/Frame\ 65.png);
+  background-image: url(/design/khan.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  height: 551px;
+  height: 100vh;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    text-align: center;
 }
 .contact {
   text-align: center;
@@ -483,13 +603,18 @@ footer {
     padding-bottom: 16px;
   }
   p {
-    font-family: "PT Serif", serif;
+    font-family: "Nunito Sans", sans-serif;
     font-weight: 400;
     font-style: regular;
     font-size: 18px;
     width: 50%;
     margin-inline: auto;
   }
+}
+.pemail{
+ text-decoration: underline;
+     text-underline-offset: 3px;
+
 }
 .discuss-image {
   background-color: #000000;
@@ -537,6 +662,11 @@ footer {
 }
 .close {
   display: none;
+          position: absolute;
+        top: 20px;
+        right: 20px;
+        background-color: transparent;
+        border: none;
 }
 @media (max-width: 80rem) {
   .cap {
@@ -555,15 +685,41 @@ footer {
       width: 100%;
     }
   }
-
+  .employee{
+    p{
+      width: 50%;
+    }
+  }
 }
 @media (max-width:1024px) {
   .About {
     flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .write{
+    h1{
+      width: 100%;
+      font-size: 40px;
+    }
+  }
+  .back-img{
+    p{
+      width: 50%;
+    }
+  }
+  .mob,.build-image{
+    width: 100%;
   }
   .organization {
     flex-direction: column;
     text-align: center;
+  }
+  .box-content{
+    width: 100%;
+  }
+  .boxes{
+    width: 100%;
   }
   .email {
   h3 {
@@ -571,6 +727,9 @@ footer {
     font-weight: 400;
     font-size: 16px;
   }
+}
+.email-img{
+  justify-content: center;
 }
 .top2{
   flex-direction: column;
@@ -588,6 +747,11 @@ footer {
 .singular-text{
   width: 100%;
 }
+.singular-image{
+  width: 100%;
+  height: 700px;
+  border-radius: 40px;
+}
 .index{
   p{
     text-align: center;
@@ -595,7 +759,7 @@ footer {
 }
 .employee{
  p{
-  width: 65%;
+  width: 50%;
  }
 }
 .ul-list{
@@ -622,6 +786,11 @@ footer {
 .mailbox-text{
   justify-content: center;
 }
+.ul-list{
+  align-items: center;
+  width: 326px;
+  padding-right: 0;
+}
 
 }
 
@@ -631,11 +800,27 @@ footer {
       padding-inline: 0;
     }
   }
+  .ul-list{
+    text-align: center;
+    align-items: start;
+    ul{
+      width: 100%;
+    }
+  }
+  .Find{
+    margin-top: 40px;
+  }
+  .back-img{
+    p{
+      width: 100%;
+    }
+  }
   .write {
     align-items: center;
     h1 {
       width: 100%;
       text-align: center;
+      font-size: 36px;
     }
   }
   .close {
@@ -644,6 +829,7 @@ footer {
   .top {
     h1 {
       padding-inline: 0;
+      font-size: 35px;
     }
   }
   .foot {
@@ -666,7 +852,8 @@ footer {
   }
   .second-button {
     display: block;
-    background-color: red;
+    background-color: transparent;
+    border: none;
   }
   .listing {
     width: 100%;
@@ -727,6 +914,12 @@ footer {
     }
     
   }
+  .plural{
+    object-fit: contain;
+  }
+  .build-image,.singular-image{
+    height: 300px;
+  }
   .Allingham-text,.build-image,.singular-image{
       width: 100%;
     }
@@ -743,11 +936,35 @@ footer {
         font-size: 16px;
       }
     }
-    
+    footer{
+      padding-bottom: 0;
+      padding-top: 30px;
+    }
+    .foot{
+      padding-bottom: 30px;
+    }
+    .Logo-heading{
+      h1{
+        font-size: 30px;
+      }
+    }
+    .index{
+      p{
+        font-size: 16px;
+      }
+    }
+    .ul-list{
+      
+        font-size: 18px;
+      }
+  
 }
 @media (max-width: 33.75rem) {
   .boxes {
     grid-template-columns: repeat(1, 1fr);
+  }
+  .Contact-us{
+    padding-inline: 20px;
   }
   .foot {
     padding-inline: 0;
@@ -793,5 +1010,33 @@ footer {
       font-size: 29px;
     }
   }
- 
+  .About-image{
+    width: 100%;
+  }
+  .Allingham{
+    h1{
+      font-size: 25px;
+    }
+  }
+  .Allingham-text{
+    p{
+      font-size: 14px;
+    }
+  }
+  .build-text{
+    h1{
+      font-size: 30px;
+    }
+    p{
+      font-size: 14px;
+    }
+  }
+ .singular-text{
+  h1{
+    font-size: 30px;
+  }
+  p{
+    font-size: 14px;
+  }
+ }
 }
