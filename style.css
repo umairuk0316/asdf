@@ -432,6 +432,7 @@ footer {
   height: 607px;
   border-radius: 40px;
   overflow: hidden;
+  flex-shrink: 0;
 }
 .build-text {
   h1 {
@@ -690,6 +691,19 @@ width: 354px;
       width: 50%;
     }
   }
+  .org-text{
+    h1{
+      font-size: 35px;
+    }
+  }
+  .back-img{
+    p{
+      width: 39%;
+    }
+  }
+  .Contact-us{
+    padding-inline: 4.9375rem;
+  }
 }
 @media (max-width:1024px) {
   .About {
@@ -705,7 +719,7 @@ width: 354px;
   }
   .back-img{
     p{
-      width: 50%;
+      width: 29%;
     }
   }
   .mob,.build-image{
@@ -757,6 +771,16 @@ width: 354px;
     text-align: center;
   }
 }
+.top{
+  h1{
+    padding-inline: 0;
+  }
+}
+.box-content{
+  p{
+    padding-inline: 0;
+  }
+}
 .employee{
  p{
   width: 50%;
@@ -791,6 +815,9 @@ width: 354px;
   width: 326px;
   padding-right: 0;
 }
+.foot{
+  padding-inline: 0;
+}
 
 }
 
@@ -821,6 +848,9 @@ width: 354px;
       width: 100%;
       text-align: center;
       font-size: 36px;
+    }
+    p{
+      text-align: center;
     }
   }
   .close {
@@ -904,7 +934,9 @@ width: 354px;
 .image-pic{
   width: 100%;
 }
-
+.About-image{
+    width: 100%;
+   }
 }
 @media (max-width:540px){
   .Allingham{
@@ -957,11 +989,13 @@ width: 354px;
       
         font-size: 18px;
       }
-  
+   
 }
 @media (max-width: 33.75rem) {
   .boxes {
-    grid-template-columns: repeat(1, 1fr);
+            display: flex;
+        flex-direction: column;
+        align-items: center;
   }
   .Contact-us{
     padding-inline: 20px;
